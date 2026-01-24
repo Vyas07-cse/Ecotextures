@@ -1,0 +1,50 @@
+<div class="container">
+  <header>
+    <h1>{{ data.name }}</h1>
+    <p class="goal">{{ data.goal }}</p>
+  </header>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="service-card" *ngFor="let s of data.services">
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.desc }}</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Eco Textures</h2>
+    <p>We specialize in creating sustainable and beautiful spaces that harmonize with nature. Our team of expert designers combines innovative materials with eco-friendly practices to deliver exceptional results for both interior and exterior projects.</p>
+    <p>With years of experience in sustainable design, we help our clients achieve their vision while minimizing environmental impact.</p>
+    <a href="mailto:{{ data.contact.email }}" class="cta-btn">Get in Touch</a>
+  </section>
+
+  <section class="portfolio">
+    <h2>Our Work</h2>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/300/200?random=1" alt="Interior Design Work 1">
+        <p>Luxury Living Room</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/300/200?random=2" alt="Interior Design Work 2">
+        <p>Modern Kitchen</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/300/200?random=3" alt="Exterior Design Work 1">
+        <p>Sustainable Garden</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/300/200?random=4" alt="Exterior Design Work 2">
+        <p>Eco-Friendly Facade</p>
+      </div>
+    </div>
+    <div class="download-section">
+      <a href="/assets/portfolio.pdf" download class="download-btn">Download Full Portfolio PDF</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact: {{ data.contact.phone }} | {{ data.contact.email }}</p>
+  </footer>
+</div>
